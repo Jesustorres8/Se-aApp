@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    
+    <!-- Fondo circular oscuro -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M100,100 m-90,0 a90,90 0 1,0 180,0 a90,90 0 1,0 -180,0" />
+    
+    <!-- Círculo exterior amarillo neón -->
+    <path
+        android:fillColor="#FFFF00"
+        android:pathData="M100,100 m-85,0 a85,85 0 1,0 170,0 a85,85 0 1,0 -170,0" />
+    
+    <!-- Círculo interior negro -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M100,100 m-75,0 a75,75 0 1,0 150,0 a75,75 0 1,0 -150,0" />
+    
+    <!-- Letra S estilizada -->
+    <path
+        android:fillColor="#FFFF00"
+        android:pathData="M70,60 Q85,60 85,75 Q85,85 75,85 Q65,85 65,75 Q65,70 70,70 Q75,70 75,75 Q75,80 80,80 Q85,80 85,85 Q85,95 75,95 Q65,95 65,85 Q65,75 70,75 Q75,75 75,80 Q75,85 70,85 Q65,85 65,80 Q65,70 70,70" />
+    
+    <!-- Letra E -->
+    <path
+        android:fillColor="#FFFF00"
+        android:pathData="M90,60 L130,60 L130,70 L100,70 L100,75 L125,75 L125,85 L100,85 L100,90 L130,90 L130,100 L90,100 Z" />
+    
+    <!-- Letra Ñ -->
+    <path
+        android:fillColor="#FFFF00"
+        android:pathData="M140,60 L150,60 L150,100 L140,100 L140,60 Z" />
+    <path
+        android:fillColor="#FFFF00"
+        android:pathData="M145,55 L150,55 L150,65 L145,65 Z" />
+    
+    <!-- Letra A -->
+    <path
+        android:fillColor="#FFFF00"
+        android:pathData="M160,100 L170,60 L180,100 L175,100 L173,95 L167,95 L165,100 Z" />
+    <path
+        android:fillColor="#FFFF00"
+        android:pathData="M168,85 L172,85 L170,75 Z" />
+    
+    <!-- Letra P -->
+    <path
+        android:fillColor="#FFFF00"
+        android:pathData="M185,60 L195,60 L195,85 L185,85 L185,100 L195,100 L195,110 L185,110 Z" />
+    
+    <!-- Letra P -->
+    <path
+        android:fillColor="#FFFF00"
+        android:pathData="M200,60 L210,60 L210,85 L200,85 L200,100 L210,100 L210,110 L200,110 Z" />
+    
+    <!-- Manos haciendo señas (simplificado) -->
+    <path
+        android:fillColor="#FFFF00"
+        android:pathData="M60,120 L80,120 L80,140 L60,140 Z" />
+    <path
+        android:fillColor="#FFFF00"
+        android:pathData="M120,120 L140,120 L140,140 L120,140 Z" />
+    
+</vector> 
